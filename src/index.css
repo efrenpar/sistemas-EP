@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Montserrat", sans-serif;
+  --font-mono: "Space Grotesk", monospace;
+  
+  /* Brand Theme Colors */
+  --color-brand-primary: #c5c0ff;
+  --color-brand-on-primary: #2c2374;
+  --color-brand-primary-container: #4b4495;
+  --color-brand-on-primary-container: #c0b9ff;
+  --color-brand-secondary: #77d3ed;
+  --color-brand-background: #131313;
+  --color-brand-outline-variant: #474551;
+  --color-brand-surface-container: #20201f;
+  --color-brand-surface-container-low: #1c1b1b;
+  --color-brand-surface-container-highest: #353535;
+  --color-brand-on-surface: #e5e2e1;
+  --color-brand-on-surface-variant: #c8c4d3;
+  --color-brand-tertiary: #ffb3b6;
+  --color-brand-surface-container-lowest: #0e0e0e;
+}
+
+/* Custom fade scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #131313;
+}
+::-webkit-scrollbar-thumb {
+  background: #474551;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #77d3ed;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-background);
+    color: var(--color-brand-on-surface);
+    font-family: var(--font-sans);
+  }
+}
