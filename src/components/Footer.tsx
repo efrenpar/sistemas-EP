@@ -1,6 +1,7 @@
 import React from 'react';
 import { Section } from '../types';
 import { Globe, Mail, Heart, ArrowUpRight } from 'lucide-react';
+import logoGrande from '@/assets/logoGrande.png';
 
 interface FooterProps {
   setActiveSection: (section: Section) => void;
@@ -28,7 +29,7 @@ export default function Footer({ setActiveSection }: FooterProps) {
               <img 
                 alt="Sistemas EP Logo" 
                 className="h-9 w-9 object-contain group-hover:rotate-6 transition-transform"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-6EjeqIYx2jPgg_wg-hmHvaxofiW7iAl_tSSyHlSDINiEIVolvRiRieqHxma--K2UT2f6UdPXbREm_6G3tBHXl5nfI2VdqhSsdJdes_x0mCKz0kVd0l4XAIE8TEPuZd1USU-ypyPdjHiyp3FC5SeH-ZfHhNusyTO6LJSqCKNrhA-6W0f8MC4N0NWeeL_qo6ieMIOFSN8jvhOuK-MUMDVQHm3EkVzMTitLLd8MdSDDjEpuMvo-f-HakLv5-v9xo3bYAoTbsSjSJWo"
+                src={logoGrande}
               />
               <span className="font-headline text-lg font-bold text-[#c5c0ff] group-hover:text-white transition-colors">
                 Sistemas EP
